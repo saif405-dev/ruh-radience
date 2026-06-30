@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #9a61b7, #8b919c);
+  color: rgba(145, 128, 185, 0.642);
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}

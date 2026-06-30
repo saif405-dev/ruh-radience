@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <!-- Custom Modern Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="%PUBLIC_URL%/logo.png"
+    />
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Ruh&Radiance - Modern Fashion, Premium Style & Creative Streetwear Experience."
+    />
+
+    <meta
+      name="keywords"
+      content="Ruh&Radiance, Fashion, Streetwear, T-shirt, Modern Clothing, Premium Brand"
+    />
+
+    <meta name="author" content="Ruh&Radiance" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ruh&Radiance" />
+    <meta
+      property="og:description"
+      content="Elevate your style with Ruh&Radiance modern fashion collection."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Apple -->
+    <!-- <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" /> -->
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Manifest -->
+    <!-- <link rel="manifest" href="%PUBLIC_URL%/manifest.json" /> -->
+
+    <!-- Title -->
+    <title>Ruh&Radiance</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #020617;
+        color: white;
+        overflow-x: hidden;
+      }
+
+      /* Modern Loader */
+      #preloader {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background: linear-gradient(135deg, #020617, #0f172a, #111827);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        z-index: 9999;
+      }
+
+      .loader-logo {
+        font-size: 42px;
+        font-weight: 700;
+        background: linear-gradient(90deg, #38bdf8, #818cf8, #ec4899);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: glow 2s infinite alternate;
+      }
+
+      .loader-bar {
+        width: 180px;
+        height: 5px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 999px;
+        margin-top: 20px;
+        overflow: hidden;
+      }
+
+      .loader-fill {
+        width: 0%;
+        height: 100%;
+        background: linear-gradient(90deg, #38bdf8, #8b5cf6);
+        animation: loading 2s infinite;
+      }
+
+      @keyframes loading {
+        0% {
+          width: 0%;
+        }
+        50% {
+          width: 75%;
+        }
+        100% {
+          width: 100%;
+        }
+      }
+
+      @keyframes glow {
+        from {
+          filter: drop-shadow(0 0 5px #38bdf8);
+        }
+        to {
+          filter: drop-shadow(0 0 20px #8b5cf6);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Modern Preloader -->
+    <div id="preloader">
+      <h1 class="loader-logo">Ruh&Radiance</h1>
+
+      <div class="loader-bar">
+        <div class="loader-fill"></div>
+      </div>
+    </div>
+
+    <!-- React Root -->
+    <div id="root"></div>
+
+    <script>
+      window.addEventListener("load", () => {
+        const preloader = document.getElementById("preloader");
+
+        setTimeout(() => {
+          preloader.style.opacity = "0";
+          preloader.style.pointerEvents = "none";
+          preloader.style.transition = "0.5s";
+
+          setTimeout(() => {
+            preloader.style.display = "none";
+          }, 500);
+        }, 1200);
+      });
+    </script>
+  </body>
+</html>
