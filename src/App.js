@@ -5,7 +5,7 @@ import Navbar from "./layouts/Navbar";
 import Footer from "./layouts/Footer";
 
 import Home from "./pages/Home";
-import Appointment from "./pages/Appointment";
+import Appointment from "./components/sections/Appointment";
 import Services from "./pages/Services";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
