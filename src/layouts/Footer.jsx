@@ -82,7 +82,7 @@ function Footer() {
                 href="#"
                 className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-cyan-400 hover:bg-cyan-500 hover:text-white transition duration-300"
               >
-                <FaFacebookF />
+                <FaFacebook />
               </a>
 
               <a
