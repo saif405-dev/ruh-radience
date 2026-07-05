@@ -122,6 +122,7 @@ const About = () => {
 
         </div>
 
+
       </section>
 
       {/* WHY CHOOSE */}
