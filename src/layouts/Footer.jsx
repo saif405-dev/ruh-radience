@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import {
   FaFacebookF,
   FaInstagram,
@@ -39,33 +40,36 @@ function Footer() {
 
             <ul className="space-y-3 text-gray-400">
               <li>
-                <a href="/" className="hover:text-cyan-400 transition">
+                <Link to="/" className="hover:text-cyan-400 transition">
                   Home
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a href="/about" className="hover:text-cyan-400 transition">
+                <Link to="/about" className="hover:text-cyan-400 transition">
                   About
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a href="/services" className="hover:text-cyan-400 transition">
+                <Link to="/services" className="hover:text-cyan-400 transition">
                   Services
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a href="/appointment" className="hover:text-cyan-400 transition">
+                <Link
+                  to="/appointment"
+                  className="hover:text-cyan-400 transition"
+                >
                   Appointment
-                </a>
+                </Link>
               </li>
 
               <li>
-                <a href="/contact" className="hover:text-cyan-400 transition">
+                <Link to="/contact" className="hover:text-cyan-400 transition">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -79,28 +83,32 @@ function Footer() {
             <div className="flex gap-4">
 
               <a
-                href="#"
+                href="/"
+                aria-label="Facebook"
                 className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-cyan-400 hover:bg-cyan-500 hover:text-white transition duration-300"
               >
-                <FaFacebook />
+                <FaFacebookF />
               </a>
 
               <a
-                href="#"
+                href="/"
+                aria-label="Instagram"
                 className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-pink-400 hover:bg-pink-500 hover:text-white transition duration-300"
               >
                 <FaInstagram />
               </a>
 
               <a
-                href="#"
+                href="/"
+                aria-label="LinkedIn"
                 className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-blue-400 hover:bg-blue-500 hover:text-white transition duration-300"
               >
                 <FaLinkedinIn />
               </a>
 
               <a
-                href="#"
+                href="/"
+                aria-label="GitHub"
                 className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:bg-gray-700 hover:text-white transition duration-300"
               >
                 <FaGithub />
